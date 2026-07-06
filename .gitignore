@@ -1,0 +1,41 @@
+# Secrets — never commit
+.env
+*.env
+.env.*
+
+# Python caches and environments
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Node/Vite frontend dependencies and build targets
+frontend/node_modules/
+frontend/dist/
+frontend/.eslintcache
+
+# ADK local state databases and graphs
+.adk/
+*.db
+
+# Test & lint caches
+.pytest_cache/
+.ruff_cache/
+
+# OS/System files
+.DS_Store
+Thumbs.db
+
+# Terraform state (may contain cloud secrets)
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+
+# Development trace artifacts and logs
+artifacts/
+*.log

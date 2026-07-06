@@ -1,0 +1,25 @@
+CampusPilot AI — Spoken Video Walkthrough Demo Script
+
+[0:00 — HOOK]
+"Welcome to CampusPilot AI, the ultimate co-pilot dashboard for college students to balance study plans, quiz reviews, career tasks, and schedules."
+
+[0:20 — WHAT IT IS]
+"Built as a Kaggle Capstone project on Google ADK v2, CampusPilot acts as a secure Multi-Agent team, helping students transition smoothly between academic demands and career prep."
+
+[0:40 — SHOW THE BANNER]
+(Cue: Show assets/cover_page_banner.png)
+"Here is our cover banner, highlighting our core pillars: Intelligent Study, Secure Coaching, and Adaptive Scheduling."
+
+[1:00 — ARCHITECTURE]
+(Cue: Show assets/architecture_diagram.png)
+"Looking at our architecture, every request passes through a Security Checkpoint to remove sensitive PII before reaching the central Orchestrator. The Orchestrator delegates tasks to our specialized agents: Career Coach, Study Planner, Quiz Generator, and Resume Agent."
+
+[2:00 — LIVE DEMO]
+(Cue: Switch to playground at http://localhost:18081 or web dashboard)
+"Let's input a resume and a job description. Notice how the Resume Agent outputs specific structural tips. Next, let's request a draft calendar. The workflow pauses for Human-in-the-loop approval before final output."
+
+[3:00 — SECURITY & MCP]
+"Our backend uses a custom MCP server to access local student documents. All operations are cataloged securely in structured JSON audit logs."
+
+[3:30 — CLOSING]
+"CampusPilot AI demonstrates how agent workflows can streamline student success. Thank you."
